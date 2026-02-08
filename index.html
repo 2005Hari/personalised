@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+    <title>A Question For You 💍</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+
+    <!-- WebGL Canvas -->
+    <div id="canvas-container"></div>
+
+    <!-- UI Layer -->
+    <div id="ui-layer">
+
+        <!-- Intro Screen -->
+        <section class="scene active" id="scene-0">
+            <div class="content">
+                <h1 class="fade-in">Hey love...</h1>
+                <p class="fade-in delay-1">I have something to ask you.</p>
+                <div class="interaction-hint fade-in delay-2">
+                    <span class="icon">♪</span>
+                    <span>Turn up your volume & Tap to start</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 1: Admiration -->
+        <section class="scene" id="scene-1">
+            <div class="content">
+                <h2 class="text-reveal">You shine so bright...</h2>
+                <p class="text-reveal delay-1">Every moment with you feels like a beautiful dream.</p>
+                <p class="text-reveal delay-2">You deserve all the happiness in the universe.</p>
+            </div>
+        </section>
+
+        <!-- Scene 2: Playful / Connection -->
+        <section class="scene" id="scene-2">
+            <div class="content">
+                <h2 class="text-reveal">Time freezes with you.</h2>
+                <p class="text-reveal delay-1">I cherish every second we spend together.</p>
+                <p class="text-reveal delay-2">You are my favorite person.</p>
+            </div>
+        </section>
+
+        <!-- Scene 3: Emotional Depth -->
+        <section class="scene" id="scene-3">
+            <div class="content">
+                <h2 class="text-reveal">With you...</h2>
+                <p class="text-reveal delay-1">Every moment feels special.</p>
+                <p class="text-reveal delay-2">You make me so happy.</p>
+            </div>
+        </section>
+
+        <!-- Scene 4: The Reveal -->
+        <section class="scene" id="scene-4">
+            <div class="content">
+                <div class="final-message">
+                    <h1 class="glow-text">Happy Propose Day 💍</h1>
+                    <p>Will you be mine?</p>
+                    <p class="small">Say yes?</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene Navigation/Progress -->
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+
+        <div class="next-trigger"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
